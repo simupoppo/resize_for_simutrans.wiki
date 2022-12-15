@@ -30,7 +30,8 @@ ns.tar.gz または resize_for_simutrans.7z ファイルがあります。こち
 
 6. 数秒立つと、画像が生成されます。成功した場合、このように表示されます。
 ![wiki_6](https://user-images.githubusercontent.com/118958719/207828720-ca28493b-cefb-4d95-bbd4-aa160a2e8cf3.png)
-元画像のpakサイズが不正確な場合など、エラーが発生した場合はこのように表示されます。
+
+7. 元画像のpakサイズが不正確な場合など、エラーが発生した場合はこのように表示されます。
 ![wiki_7](https://user-images.githubusercontent.com/118958719/207828722-2efc8c49-74d8-45c4-a318-eb87eac153ff.png)
 
 # 変換メカニズムとご使用時の注意点
