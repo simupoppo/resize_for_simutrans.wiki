@@ -51,15 +51,19 @@ ns.tar.gz または resize_for_simutrans.7z ファイルがあります。こち
 - モード:「くっきり」
 
 オリジナル
+
 ![gomipak](https://user-images.githubusercontent.com/118958719/207840656-48a01332-d488-4f3f-b590-1f59615b41bd.PNG)
 
 0.5倍
+
 ![gomipak1](https://user-images.githubusercontent.com/118958719/207840658-de216a26-1116-42c1-93a9-08ce071c93e2.PNG)
 
 2倍
+
 ![gomipak2](https://user-images.githubusercontent.com/118958719/207840664-5b4dfe21-9ecb-4fdf-9afd-021dcd1b2445.PNG)
 
 4倍
+
 ![gomipak3](https://user-images.githubusercontent.com/118958719/207840666-2c61db92-b4c7-4bcd-b476-1499c85478a5.PNG)
 
 
