@@ -56,6 +56,10 @@ ns.tar.gz または resize_for_simutrans.7z ファイルがあります。こち
 
 ![gomipak](https://user-images.githubusercontent.com/118958719/207840656-48a01332-d488-4f3f-b590-1f59615b41bd.PNG)
 
+3/8倍
+
+![gomipak12](https://user-images.githubusercontent.com/118958719/207842197-7f50b328-f9c5-4d21-952f-719165555c32.PNG)
+
 0.5倍
 
 ![gomipak1](https://user-images.githubusercontent.com/118958719/207840658-de216a26-1116-42c1-93a9-08ce071c93e2.PNG)
