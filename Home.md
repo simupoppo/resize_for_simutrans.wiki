@@ -44,6 +44,23 @@ ns.tar.gz または resize_for_simutrans.7z ファイルがあります。こち
 
 あくまで輪郭がぼやけることを軽減することが目的のため、使用された際には、最後の修正の処理を画像編集ソフトで行っていただくようお願いいたします。
 
+# 使用例
+
+著作権フリーの建物画像を様々に拡大縮小してみました。
+
+- モード:「くっきり」
+
+オリジナル
+![gomipak](https://user-images.githubusercontent.com/118958719/207840656-48a01332-d488-4f3f-b590-1f59615b41bd.PNG)
+
+0.5倍
+![gomipak1](https://user-images.githubusercontent.com/118958719/207840658-de216a26-1116-42c1-93a9-08ce071c93e2.PNG)
+
+2倍
+![gomipak2](https://user-images.githubusercontent.com/118958719/207840664-5b4dfe21-9ecb-4fdf-9afd-021dcd1b2445.PNG)
+
+4倍
+![gomipak3](https://user-images.githubusercontent.com/118958719/207840666-2c61db92-b4c7-4bcd-b476-1499c85478a5.PNG)
 
 
 # トラブルシューティング
