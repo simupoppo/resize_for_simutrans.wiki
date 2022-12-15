@@ -74,6 +74,12 @@ ns.tar.gz または resize_for_simutrans.7z ファイルがあります。こち
 
 - モード:「ぼんやり」
 
+3/8倍
+
+![bon3](https://user-images.githubusercontent.com/118958719/207875593-41bda309-4873-4829-8380-95e35b56a612.png)
+
+
+
 0.5倍
 
 ![bon1](https://user-images.githubusercontent.com/118958719/207842695-7489bd80-8734-4180-804c-06bcbb01e049.png)
